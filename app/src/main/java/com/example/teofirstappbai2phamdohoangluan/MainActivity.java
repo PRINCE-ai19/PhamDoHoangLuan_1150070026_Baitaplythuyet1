@@ -17,5 +17,6 @@ public class MainActivity extends AppCompatActivity {
 
         // Căn giữa nội dung trong layout
         rootLayout.setGravity(Gravity.CENTER);
+
     }
 }

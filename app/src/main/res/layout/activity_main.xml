@@ -9,7 +9,7 @@
         android:id="@+id/helloText"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Hello World Luân"
+        android:text="Xin chào !!!"
         android:textSize="24sp" />
 
 </LinearLayout>
